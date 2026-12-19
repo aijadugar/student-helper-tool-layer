@@ -18,23 +18,11 @@ DESCRIPTION = (
 )
 
 INPUT_SCHEMA = {
-    "type": "object",
     "properties": {
-        "student_id": {
-            "type": "string",
-            "description": "The student the request concerns, e.g. 'ST009'.",
-        },
-        "reason": {
-            "type": "string",
-            "description": "Short category label, e.g. 'mentor_change', 'scheduling', 'academic', 'wellbeing', 'payment', 'other'.",
-        },
-        "summary": {
-            "type": "string",
-            "description": "Short factual summary of what the coach needs to do, written for the coach.",
-        },
-    },
-    "required": ["student_id", "reason", "summary"],
-    "additionalProperties": False,
+        "student_id": {"required": True},
+        "reason": {"required": True},
+        "summary": {"required": True},
+    }
 }
 
 TOOL = {"name": NAME, "description": DESCRIPTION, "input_schema": INPUT_SCHEMA}

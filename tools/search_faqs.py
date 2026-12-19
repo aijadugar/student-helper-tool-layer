@@ -17,17 +17,7 @@ DESCRIPTION = (
     "the answer may have changed."
 )
 
-INPUT_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "query": {
-            "type": "string",
-            "description": "The question or keywords to search for, e.g. 'how long is a mentor session'.",
-        }
-    },
-    "required": ["query"],
-    "additionalProperties": False,
-}
+INPUT_SCHEMA = {"properties": {"query": {"required": True}}}
 
 TOOL = {"name": NAME, "description": DESCRIPTION, "input_schema": INPUT_SCHEMA}
 

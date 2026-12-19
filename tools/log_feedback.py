@@ -16,19 +16,10 @@ DESCRIPTION = (
 )
 
 INPUT_SCHEMA = {
-    "type": "object",
     "properties": {
-        "student_id": {
-            "type": "string",
-            "description": "The student the feedback relates to, e.g. 'ST010'.",
-        },
-        "text": {
-            "type": "string",
-            "description": "The feedback or complaint text as reported by the user.",
-        },
-    },
-    "required": ["student_id", "text"],
-    "additionalProperties": False,
+        "student_id": {"required": True},
+        "text": {"required": True},
+    }
 }
 
 TOOL = {"name": NAME, "description": DESCRIPTION, "input_schema": INPUT_SCHEMA}

@@ -13,20 +13,7 @@ DESCRIPTION = (
     "status."
 )
 
-INPUT_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "name": {
-            "type": "string",
-            "description": (
-                "Optional name or partial name to filter by, e.g. 'Tara' or 'aarav'. "
-                "Matching is case-insensitive and ignores leading/trailing spaces."
-            ),
-        }
-    },
-    "required": [],
-    "additionalProperties": False,
-}
+INPUT_SCHEMA = {"properties": {"name": {"optional": True}}}
 
 TOOL = {"name": NAME, "description": DESCRIPTION, "input_schema": INPUT_SCHEMA}
 

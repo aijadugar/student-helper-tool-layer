@@ -14,23 +14,11 @@ DESCRIPTION = (
 )
 
 INPUT_SCHEMA = {
-    "type": "object",
     "properties": {
-        "student_id": {
-            "type": "string",
-            "description": "The student's id, e.g. 'ST012'.",
-        },
-        "from": {
-            "type": "string",
-            "description": "Optional start date, inclusive, in YYYY-MM-DD format.",
-        },
-        "to": {
-            "type": "string",
-            "description": "Optional end date, inclusive, in YYYY-MM-DD format.",
-        },
-    },
-    "required": ["student_id"],
-    "additionalProperties": False,
+        "student_id": {"required": True},
+        "from": {"optional": True},
+        "to": {"optional": True},
+    }
 }
 
 TOOL = {"name": NAME, "description": DESCRIPTION, "input_schema": INPUT_SCHEMA}

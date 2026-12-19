@@ -15,20 +15,10 @@ DESCRIPTION = (
 )
 
 INPUT_SCHEMA = {
-    "type": "object",
     "properties": {
-        "student_id": {
-            "type": "string",
-            "description": "The student's id, e.g. 'ST001'.",
-        },
-        "status": {
-            "type": "string",
-            "enum": ["upcoming", "past"],
-            "description": "Optional filter: 'upcoming' or 'past'. Omit to list all sessions.",
-        },
-    },
-    "required": ["student_id"],
-    "additionalProperties": False,
+        "student_id": {"required": True},
+        "status": {"optional": True, "enum": ["upcoming", "past"]},
+    }
 }
 
 TOOL = {"name": NAME, "description": DESCRIPTION, "input_schema": INPUT_SCHEMA}

@@ -21,19 +21,10 @@ DESCRIPTION = (
 )
 
 INPUT_SCHEMA = {
-    "type": "object",
     "properties": {
-        "session_id": {
-            "type": "string",
-            "description": "The session to move, e.g. 'S005'.",
-        },
-        "new_datetime": {
-            "type": "string",
-            "description": "New start date and time in ISO-8601, e.g. '2026-12-28T17:30:00+05:30'.",
-        },
-    },
-    "required": ["session_id", "new_datetime"],
-    "additionalProperties": False,
+        "session_id": {"required": True},
+        "new_datetime": {"required": True},
+    }
 }
 
 TOOL = {"name": NAME, "description": DESCRIPTION, "input_schema": INPUT_SCHEMA}

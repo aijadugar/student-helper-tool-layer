@@ -32,8 +32,7 @@ def tool_definitions():
         {
             "name": module.TOOL["name"],
             "description": module.TOOL["description"],
-            "input_schema": module.TOOL["input_schema"],
-            "parameters": module.TOOL["input_schema"],
+            "input_schema": module.TOOL["input_schema"]["properties"],
         }
         for module in _MODULES
     ]

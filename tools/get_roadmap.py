@@ -12,17 +12,7 @@ DESCRIPTION = (
     "when answering questions like 'what's left on the roadmap?'."
 )
 
-INPUT_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "student_id": {
-            "type": "string",
-            "description": "The student's id, e.g. 'ST001'. Must be a student the caller can access.",
-        }
-    },
-    "required": ["student_id"],
-    "additionalProperties": False,
-}
+INPUT_SCHEMA = {"properties": {"student_id": {"required": True}}}
 
 TOOL = {"name": NAME, "description": DESCRIPTION, "input_schema": INPUT_SCHEMA}
 

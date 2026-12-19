@@ -9,8 +9,7 @@ def list_tools():
 
     Returns the tool catalogue (name, description, JSON schema for arguments).
     """
-    defs = tool_definitions()
-    return 200, {"ok": True, "data": {"tools": defs}, "tools": defs}
+    return 200, tool_definitions()
 
 
 def invoke_tool(store, tool_name, body):
